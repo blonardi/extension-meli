@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extension Meli</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Extension Meli</h1>
+      <p class="intro">Probá cómo cambia la tarjeta del vendedor. La publicación y los datos son ficticios.</p>
+    </header>
+
+    <div class="scenario">
+      <label for="scenario">Probá con</label>
+      <select id="scenario">
+        <option value="official">Tienda Oficial</option>
+        <option value="established">Vendedor con trayectoria</option>
+        <option value="review">Vendedor con reputación baja</option>
+        <option value="new">Vendedor con pocos datos</option>
+      </select>
+    </div>
+
+    <div class="listing">
+      <section class="product" aria-labelledby="product-name">
+        <p>Perfumes · Nuevo</p>
+        <h2 id="product-name">Perfume Ambarado 100 ml</h2>
+        <p class="price">$ 89.900</p>
+      </section>
+
+      <aside class="seller-card" aria-label="Resumen del vendedor" aria-live="polite">
+        <div>
+          <p class="seller-label">Vendido por</p>
+          <h2 class="seller-name" id="seller-name">Tienda Ejemplo</h2>
+          <p class="store-type" id="store-type">Tienda Oficial</p>
+        </div>
+        <div class="verdict" id="verdict" data-tone="good">
+          <span class="verdict-icon" id="verdict-icon" aria-hidden="true">✓</span>
+          <div>
+            <strong class="verdict-title" id="verdict-title">Buena valoración</strong>
+            <p class="verdict-reason" id="verdict-reason">Reputación verde y trayectoria de ventas.</p>
+          </div>
+        </div>
+        <dl class="sales">
+          <dt>Ventas concretadas</dt>
+          <dd>
+            <span class="sales-value" id="sales-value">1.240</span>
+            <span class="sales-period" id="sales-period">Últimos 365 días</span>
+          </dd>
+        </dl>
+        <a class="seller-link" id="seller-link" href="#seller-profile">Ver tienda de ejemplo</a>
+      </aside>
+    </div>
+
+    <section class="profile" id="seller-profile" aria-labelledby="profile-name" hidden>
+      <h2 id="profile-name" tabindex="-1">Tienda Ejemplo</h2>
+      <p id="profile-detail">Ejemplo de una publicación asociada a una Tienda Oficial.</p>
+    </section>
+  </main>
+  <script src="./seller.js" defer></script>
+</body>
+</html>
